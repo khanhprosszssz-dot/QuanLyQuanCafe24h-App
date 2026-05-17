@@ -1,0 +1,218 @@
+C:\Users\nghuy2006\source\repos\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.csproj.AssemblyReference.cache
+C:\Users\nghuy2006\source\repos\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.FrmBanHang.resources
+C:\Users\nghuy2006\source\repos\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.Properties.Resources.resources
+C:\Users\nghuy2006\source\repos\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.csproj.GenerateResource.cache
+C:\Users\nghuy2006\source\repos\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Downloads\QuanLyQuanCafe\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.csproj.AssemblyReference.cache
+C:\Users\Administrator\Downloads\QuanLyQuanCafe\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.FrmBanHang.resources
+C:\Users\Administrator\Downloads\QuanLyQuanCafe\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.Properties.Resources.resources
+C:\Users\Administrator\Downloads\QuanLyQuanCafe\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.csproj.GenerateResource.cache
+C:\Users\Administrator\Downloads\QuanLyQuanCafe\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Downloads\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\QuanLyQuanCafe.exe.config
+C:\Users\Administrator\Downloads\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\QuanLyQuanCafe.exe
+C:\Users\Administrator\Downloads\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\QuanLyQuanCafe.pdb
+C:\Users\Administrator\Downloads\QuanLyQuanCafe\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.exe
+C:\Users\Administrator\Downloads\QuanLyQuanCafe\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.pdb
+C:\Users\ITD\Downloads\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\QuanLyQuanCafe.exe.config
+C:\Users\ITD\Downloads\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\QuanLyQuanCafe.exe
+C:\Users\ITD\Downloads\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\QuanLyQuanCafe.pdb
+C:\Users\ITD\Downloads\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.csproj.AssemblyReference.cache
+C:\Users\ITD\Downloads\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.exe.config
+C:\Users\ITD\Downloads\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.FrmBanHang.resources
+C:\Users\ITD\Downloads\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.Properties.Resources.resources
+C:\Users\ITD\Downloads\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.csproj.GenerateResource.cache
+C:\Users\ITD\Downloads\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.csproj.CoreCompileInputs.cache
+C:\Users\ITD\Downloads\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.exe
+C:\Users\ITD\Downloads\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.pdb
+C:\Users\ITD\Downloads\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.FrmChonBan.resources
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\QuanLyQuanCafe.exe.config
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\QuanLyQuanCafe.exe
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\QuanLyQuanCafe.pdb
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.csproj.AssemblyReference.cache
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.FrmBanHang.resources
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.FrmChonBan.resources
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.Properties.Resources.resources
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.csproj.GenerateResource.cache
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.exe
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.pdb
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\QuanLyQuanCafe.exe.config
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\QuanLyQuanCafe.exe
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\QuanLyQuanCafe.pdb
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.csproj.AssemblyReference.cache
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.FrmBanHang.resources
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.FrmChonBan.resources
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.Properties.Resources.resources
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.csproj.GenerateResource.cache
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.exe
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.pdb
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\7up.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\americano.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\banhbonglan.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\banhcheesecake.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\banhmi.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\banhngot.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\banhsukem.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\banhtiramisu.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\bapxao.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\canhgachien.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\caphesuada.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\cappuccino.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\cavienchien.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\comchien.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\comtam.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\espresso.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\garan.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\khoailangchien.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\khoaitaychien.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\latte.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\mily.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\mixao.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\miysotkem.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\mocha.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\nuocepcantay.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\nuocepcarot.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\nuocepduahau.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\nuocepoi.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\nuoceptao.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\phomaique.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\pizzamini.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\redbull.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\sinhtobo.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\sinhtodua.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\sinhtokiwi.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\sinhtomangcau.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\sinhtosapoche.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\sinhtothanhlong.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\sinhtoxoai.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\sodadau.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\suatuoi.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\suatuoitranchau.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\traatiso.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\trabacha.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\tragung.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\traolong.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\trasuacaramel.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\trasuamatcha.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\trasuasocola.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\travai.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\trungopla.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\xucxichchien.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\trachanh.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\sinhtodau.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\nuoccam.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\pepsi.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\coca.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\caphedenda.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\trasuatruyenthong.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\trasuatranchau.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\tratac.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\trahoacuc.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\sinhtochuoi.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\nuocepdua.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\suachuauong.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\banhflan.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\trasuadau.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\trasuakhoaimon.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\nuocepluu.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\sodachanh.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\sodavietquat.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\miybotbam.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\bacxiu.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\cafeden.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\cafesua.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\tradao.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\trasua.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\cafedua.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\cafemuoi.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\7up.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\americano.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\banhbonglan.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\banhcheesecake.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\banhmi.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\banhngot.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\banhsukem.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\banhtiramisu.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\bapxao.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\cafedua.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\canhgachien.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\cafemuoi.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\caphesuada.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\cappuccino.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\cavienchien.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\comchien.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\comtam.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\espresso.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\garan.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\khoailangchien.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\khoaitaychien.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\latte.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\mily.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\mixao.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\miysotkem.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\mocha.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\nuocepcantay.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\nuocepcarot.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\nuocepduahau.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\nuocepoi.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\nuoceptao.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\phomaique.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\pizzamini.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\redbull.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\sinhtobo.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\sinhtodua.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\sinhtokiwi.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\sinhtomangcau.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\sinhtosapoche.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\sinhtothanhlong.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\sinhtoxoai.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\sodadau.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\suatuoi.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\suatuoitranchau.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\traatiso.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\trabacha.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\tragung.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\traolong.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\trasuacaramel.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\trasuamatcha.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\trasuasocola.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\travai.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\trungopla.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\xucxichchien.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\trachanh.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\sinhtodau.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\nuoccam.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\pepsi.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\coca.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\caphedenda.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\trasuatruyenthong.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\trasuatranchau.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\tratac.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\trahoacuc.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\sinhtochuoi.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\nuocepdua.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\suachuauong.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\banhflan.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\trasuadau.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\trasuakhoaimon.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\nuocepluu.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\sodachanh.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\sodavietquat.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\miybotbam.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\bacxiu.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\cafeden.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\cafesua.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\tradao.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\Images\trasua.jpg
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\QuanLyQuanCafe.exe.config
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\QuanLyQuanCafe.exe
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\bin\Debug\QuanLyQuanCafe.pdb
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.csproj.AssemblyReference.cache
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.FrmBanHang.resources
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.FrmChonBan.resources
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.Properties.Resources.resources
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.csproj.GenerateResource.cache
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.exe
+C:\Users\Administrator\Downloads\QuanLyQuanCafe-SUPER-PRO (1)\QuanLyQuanCafe-SUPER-PRO\QuanLyQuanCafe (1) (1)\QuanLyQuanCafe\QuanLyQuanCafe\QuanLyQuanCafe\obj\Debug\QuanLyQuanCafe.pdb
